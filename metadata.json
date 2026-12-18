@@ -1,0 +1,6 @@
+{
+  "name": "SPENDORA",
+  "description": "Smart Financial Expense Tracking and Management System built for India in Indian Rupees (₹), featuring budgets, analytics, reports, smart recommendations, and private owner feedback moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
